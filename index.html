@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>徐陆杭 | AI 与系统方向开发者</title>
+    
+    <meta name="description" content="徐陆杭，香港中文大学（深圳）电子与计算机工程本科在读，关注 LLM Agent、RAG 应用、操作系统与计算机体系结构。">
+    <meta name="keywords" content="徐陆杭, 个人网站, AI 算法工程师, 研发工程师, LLM Agent, RAG, 操作系统, RISC-V">
+    <meta property="og:title" content="徐陆杭 | AI 与系统方向开发者">
+    <meta property="og:description" content="探索我的 AI Agent、RAG、操作系统和计算机体系结构项目。">
+    <meta property="og:type" content="website">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">
+          <i data-lucide="code-2"></i>
+          <span>徐陆杭</span>
+        </a>
+        <button class="menu-toggle">
+          <i data-lucide="menu"></i>
+        </button>
+        <div class="nav-links">
+          <a href="#home" class="active">首页</a>
+          <a href="#about">关于</a>
+          <a href="#skills">技能</a>
+          <a href="#projects">项目</a>
+          <a href="#contact">联系我</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero bg-gradient-animated">
+      <div class="shape shape-1 float-element"></div>
+      <div class="shape shape-2 float-element" style="animation-delay: -3s;"></div>
+      
+      <div class="container">
+        <div class="hero-content animate-on-scroll">
+          <span class="hero-greeting">Hi, 我是</span>
+          <h1 class="hero-title">徐陆杭</h1>
+          <div class="hero-subtitle">
+            一名 <span class="typewriter"></span><span class="typewriter-cursor"></span>
+          </div>
+          <p class="hero-description">
+            香港中文大学（深圳）电子与计算机工程本科在读，关注 LLM Agent、RAG 应用、操作系统内核与计算机体系结构。
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <i data-lucide="folder-git-2"></i>
+              查看项目
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i data-lucide="mail"></i>
+              联系我
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container">
+        <div class="section-title animate-on-scroll">
+          <h2>关于我</h2>
+          <p class="section-subtitle">教育背景与技术方向</p>
+        </div>
+        
+        <div class="grid grid-cols-2 animate-on-scroll" style="align-items: center;">
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Workspace" style="border-radius: 12px;">
+          </div>
+          <div class="about-content">
+            <h3>电子与计算机工程 | AI 与系统方向</h3>
+            <p>
+              我目前就读于香港中文大学（深圳）理工学院，主修电子与计算机工程（计算机工程方向），预计 2027 年 6 月毕业，Major GPA 3.67 / 4.00。
+            </p>
+            <p>
+              我的项目经历主要围绕 AI Agent 工程化、RAG 文档问答、操作系统内核与计算机体系结构展开。相比只停留在调用接口，我更喜欢把模型能力、系统抽象和工程实现真正串起来，做成可以运行、可以扩展的应用。
+            </p>
+            
+            <div class="timeline">
+              <div class="timeline-item">
+                <h4>2023 - 预计 2027.06</h4>
+                <p>香港中文大学（深圳）理工学院，本科在读，电子与计算机工程（计算机工程方向）。</p>
+              </div>
+              <div class="timeline-item">
+                <h4>核心课程</h4>
+                <p>C/C++ 程序设计、数据结构、计算机体系结构、操作系统、最优化、机器学习、数据库系统。</p>
+              </div>
+              <div class="timeline-item">
+                <h4>校园经历</h4>
+                <p>CUHKSZ uBuddies 朋辈心理辅导组织成员，RoboMaster 战队成员。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-title animate-on-scroll">
+          <h2>技术栈</h2>
+          <p class="section-subtitle">从 AI 应用到系统底层的技术组合</p>
+        </div>
+        
+        <div class="grid grid-cols-3 animate-on-scroll">
+          <div class="card">
+            <h3 class="skill-category-title"><i data-lucide="code-2"></i> 编程语言</h3>
+            <div class="skill-list">
+              <div class="skill-item">
+                <i data-lucide="file-code-2" class="skill-icon"></i>
+                <span>Python</span>
+              </div>
+              <div class="skill-item">
+                <i data-lucide="file-json" class="skill-icon"></i>
+                <span>Java</span>
+              </div>
+              <div class="skill-item">
+                <i data-lucide="terminal" class="skill-icon"></i>
+                <span>C/C++</span>
+              </div>
+              <div class="skill-item">
+                <i data-lucide="braces" class="skill-icon"></i>
+                <span>VHDL</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="card">
+            <h3 class="skill-category-title"><i data-lucide="brain-circuit"></i> AI & 全栈</h3>
+            <div class="skill-list">
+              <div class="skill-item">
+                <i data-lucide="bot" class="skill-icon"></i>
+                <span>LLM Agent</span>
+              </div>
+              <div class="skill-item">
+                <i data-lucide="search-code" class="skill-icon"></i>
+                <span>RAG</span>
+              </div>
+              <div class="skill-item">
+                <i data-lucide="database" class="skill-icon"></i>
+                <span>MySQL</span>
+              </div>
+              <div class="skill-item">
+                <i data-lucide="network" class="skill-icon"></i>
+                <span>Qdrant / Neo4j</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="card">
+            <h3 class="skill-category-title"><i data-lucide="wrench"></i> 工具 & 系统</h3>
+            <div class="skill-list">
+              <div class="skill-item">
+                <i data-lucide="git-merge" class="skill-icon"></i>
+                <span>Git</span>
+              </div>
+              <div class="skill-item">
+                <i data-lucide="container" class="skill-icon"></i>
+                <span>Docker</span>
+              </div>
+              <div class="skill-item">
+                <i data-lucide="cpu" class="skill-icon"></i>
+                <span>Xilinx Vivado</span>
+              </div>
+              <div class="skill-item">
+                <i data-lucide="sparkles" class="skill-icon"></i>
+                <span>GitHub Copilot</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-title animate-on-scroll">
+          <h2>项目作品</h2>
+        </div>
+        
+        <div class="project-filter animate-on-scroll">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="ai">AI 应用</button>
+          <button class="filter-btn" data-filter="systems">系统底层</button>
+          <button class="filter-btn" data-filter="game">游戏开发</button>
+        </div>
+        
+        <div class="grid grid-cols-3">
+          <div class="card project-card animate-on-scroll" data-category="ai">
+            <h3>模块化与可扩展 LLM Agent 框架</h3>
+            <p>从零构建可扩展 Agent 框架，设计统一消息流管理与接口抽象层，支持多种 LLM 后端灵活切换，并实现 Simple、ReAct、Reflection、Plan-and-Solve 等推理范式。</p>
+            <div style="margin-top: 10px;">
+              <span class="tag">LLM Agent</span>
+              <span class="tag">Prompt Engineering</span>
+              <span class="tag">Tool Calling</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Alex-xlh/agent" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding: 0.25rem 0.75rem; font-size: 0.9rem;">
+                <i data-lucide="external-link" style="width: 16px; height: 16px;"></i> 详情
+              </a>
+            </div>
+          </div>
+          
+          <div class="card project-card animate-on-scroll" data-category="ai">
+            <h3>基于 RAG 与多级记忆引擎的智能问答助手</h3>
+            <p>基于自研 Agent 框架开发交互式文档学习 Web 应用，整合 PDF 解析、语义分块、多查询扩展、HyDE 检索与多维记忆机制，支持复杂文档的个性化问答。</p>
+            <div style="margin-top: 10px;">
+              <span class="tag">Python</span>
+              <span class="tag">RAG</span>
+              <span class="tag">Qdrant</span>
+              <span class="tag">Neo4j</span>
+              <span class="tag">Gradio</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Alex-xlh/SmartDoc-RAG-Assistant" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding: 0.25rem 0.75rem; font-size: 0.9rem;">
+                <i data-lucide="external-link" style="width: 16px; height: 16px;"></i> 详情
+              </a>
+            </div>
+          </div>
+
+          <div class="card project-card animate-on-scroll" data-category="ai">
+            <h3>AI 智能伴侣</h3>
+            <p>基于 Streamlit 构建的一站式 AI 个性化伴侣应用，接入 DeepSeek Chat，并结合 Fish Audio WebSocket 流式 TTS，实现可自定义人设、昵称和语音回复的聊天体验。</p>
+            <div style="margin-top: 10px;">
+              <span class="tag">Python</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">DeepSeek</span>
+              <span class="tag">Fish Audio</span>
+              <span class="tag">WebSocket</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Alex-xlh/ai_assistant" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding: 0.25rem 0.75rem; font-size: 0.9rem;">
+                <i data-lucide="external-link" style="width: 16px; height: 16px;"></i> 详情
+              </a>
+            </div>
+          </div>
+          
+          <div class="card project-card animate-on-scroll" data-category="systems">
+            <h3>xv6 操作系统内核开发</h3>
+            <p>深入修改 xv6 内核，实现多级反馈队列调度器、动态优先级升降级逻辑、mmap / munmap 系统调用与用户进程虚拟内存区域管理。</p>
+            <div style="margin-top: 10px;">
+              <span class="tag">Operating System</span>
+              <span class="tag">MLFQ</span>
+              <span class="tag">Virtual Memory</span>
+              <span class="tag">C</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Alex-xlh/xv6-Kernel-Optimization" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding: 0.25rem 0.75rem; font-size: 0.9rem;">
+                <i data-lucide="external-link" style="width: 16px; height: 16px;"></i> 详情
+              </a>
+            </div>
+          </div>
+
+          <div class="card project-card animate-on-scroll" data-category="systems">
+            <h3>RISC-V 处理器与多级缓存模拟器</h3>
+            <p>实现 RV32I 处理器模拟器与多级存储层次模型，扩展 fmadd 指令、集成数据转发机制，并构建 L1-L3 缓存、Victim Cache 与 Stride-Based 预取算法。</p>
+            <div style="margin-top: 10px;">
+              <span class="tag">C++</span>
+              <span class="tag">RISC-V</span>
+              <span class="tag">Cache Simulator</span>
+              <span class="tag">PINTool</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Alex-xlh/RISCV-Processor-Sim" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding: 0.25rem 0.75rem; font-size: 0.9rem;">
+                <i data-lucide="external-link" style="width: 16px; height: 16px;"></i> 详情
+              </a>
+            </div>
+          </div>
+
+          <div class="card project-card animate-on-scroll" data-category="game">
+            <h3>2D Roguelike Game</h3>
+            <p>Unity / C# 协作开发的 2D Roguelike 游戏项目。个人负责祝福系统页面、梦神随机出现与台词、NPC 对话系统、碎片回忆系统，以及开场和结尾动画与场景跳转流程。</p>
+            <div style="margin-top: 10px;">
+              <span class="tag">Unity</span>
+              <span class="tag">C#</span>
+              <span class="tag">Roguelike</span>
+              <span class="tag">Dialogue System</span>
+              <span class="tag">Animation</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Alex-xlh/2D-Roguelike-Game" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding: 0.25rem 0.75rem; font-size: 0.9rem;">
+                <i data-lucide="external-link" style="width: 16px; height: 16px;"></i> 详情
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-title animate-on-scroll">
+          <h2>联系我</h2>
+          <p class="section-subtitle">Life is like a box of chocolates, you never know what you're gonna get.</p>
+        </div>
+        
+        <div class="contact-panel card animate-on-scroll">
+          <div>
+            <h3 style="margin-bottom: var(--spacing-lg);">欢迎联系我</h3>
+            <p>如果你想交流项目、技术方向或合作机会，可以通过下面这些方式联系我。</p>
+            
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i data-lucide="mail"></i>
+                </div>
+                <span>123030073@link.cuhk.edu.cn</span>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i data-lucide="github"></i>
+                </div>
+                <a href="https://github.com/Alex-xlh?tab=repositories" target="_blank" rel="noopener noreferrer">github.com/Alex-xlh</a>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i data-lucide="map-pin"></i>
+                </div>
+                <span>香港中文大学（深圳）</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 徐陆杭. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Background Music Player -->
+    <div id="music-player" class="music-player">
+      <button id="music-toggle" class="music-btn" aria-label="Toggle Music">
+        <i data-lucide="music" class="music-icon"></i>
+      </button>
+      <!-- 这是一个公开的免费轻音乐作为占位，你可以稍后替换为自己的 mp3 文件 -->
+      <audio id="bg-music" loop src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+    </div>
+
+    <!-- Web Pet (网页桌宠) -->
+    <div id="web-pet" class="web-pet">
+      <div class="pet-speech-bubble" id="pet-bubble">嗨，我在陪你一起看网站哦！</div>
+      <!-- 这是一个可爱的机器人 SVG 作为桌宠占位图 -->
+      <img src="/images/74b5b46c39734f0694a6d0b2a4ab3c43.gif" alt="Web Pet" class="pet-img" draggable="false">
+    </div>
+
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>
